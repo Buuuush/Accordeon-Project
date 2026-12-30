@@ -7,5 +7,6 @@
 
   <ItemGroup>
     <EmbeddedResource Include="Repertoire\*.json" />
+    <EmbeddedResource Include="Keyboard\*.json" />
   </ItemGroup>
 </Project>

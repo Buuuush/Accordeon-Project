@@ -1,0 +1,42 @@
+{
+  "name": "Sol/Do",
+  "width": 300,
+  "height": 845,
+  "diameter": 68,
+  "rowX": [78, 150, 222],
+  "rowY": [
+    [40, 115, 193, 265, 340, 419, 490, 568, 647, 726, 803],
+    [65, 141, 220, 295, 372, 450, 527, 608, 688, 772],
+    [95, 177, 255, 332, 412, 491, 570, 652, 734]
+  ],
+  "rowNames": ["extérieure", "médiane", "intérieure"],
+  "rows": [
+    {
+      "suffix": "",
+      "push": ["Si2", "Ré3", "Sol3", "Si3", "Ré4", "Sol4", "Si4", "Ré5", "Sol5", "Si5", "Ré6"],
+      "pull": ["Mi3", "Fa#3", "La3", "Do4", "Mi4", "Fa#4", "La4", "Do5", "Mi5", "Fa#5", "La5"]
+    },
+    {
+      "suffix": "'",
+      "push": ["Mi3", "Sol3", "Do4", "Mi4", "Sol4", "Do5", "Mi5", "Sol5", "Do6", "Mi6"],
+      "pull": ["Fa3", "Si3", "Ré4", "Fa4", "La4", "Si4", "Ré5", "Fa5", "La5", "Si5"]
+    },
+    {
+      "suffix": "''",
+      "push": ["Sol#3", "La3", "Mib4", "Sol#4", "La4", "Mib5", "Sol#5", "La5", "Mib6"],
+      "pull": ["Sib3", "Do#4", "Sol4", "Sol#4", "Sib4", "Do#5", "Sol5", "Sol#5", "Sib5"]
+    }
+  ],
+  "course": [
+    { "title": "Découvrir la rangée extérieure", "row": 0, "skill": "Visuel" },
+    { "title": "Jouer la rangée extérieure", "row": 0, "skill": "Jeu" },
+    { "title": "Découvrir la rangée médiane", "row": 1, "skill": "Visuel" },
+    { "title": "Jouer la rangée médiane", "row": 1, "skill": "Jeu" },
+    { "title": "Découvrir la rangée intérieure", "row": 2, "skill": "Visuel" },
+    { "title": "Jouer la rangée intérieure", "row": 2, "skill": "Jeu" },
+    { "title": "Reconnaître la rangée extérieure à l’oreille", "row": 0, "skill": "Oreille" },
+    { "title": "Reconnaître la rangée médiane à l’oreille", "row": 1, "skill": "Oreille" },
+    { "title": "Reconnaître la rangée intérieure à l’oreille", "row": 2, "skill": "Oreille" }
+  ],
+  "referenceNote": "Sol4"
+}

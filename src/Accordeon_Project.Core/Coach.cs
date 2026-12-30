@@ -8,18 +8,9 @@ public sealed record Advice(string Title, string Reason, Skill Skill, int Row, b
 
 public static class Coach
 {
-    public static IReadOnlyList<Step> Course { get; } =
-    [
-        new("Découvrir la rangée extérieure", 0, Skill.Visuel),
-        new("Jouer la rangée extérieure", 0, Skill.Jeu),
-        new("Découvrir la rangée médiane", 1, Skill.Visuel),
-        new("Jouer la rangée médiane", 1, Skill.Jeu),
-        new("Découvrir la rangée intérieure", 2, Skill.Visuel),
-        new("Jouer la rangée intérieure", 2, Skill.Jeu),
-        new("Reconnaître la rangée extérieure à l’oreille", 0, Skill.Oreille),
-        new("Reconnaître la rangée médiane à l’oreille", 1, Skill.Oreille),
-        new("Reconnaître la rangée intérieure à l’oreille", 2, Skill.Oreille),
-    ];
+    public static IReadOnlyList<Step> Course { get; } = KeyboardProfile.Current.Course
+        .Select(s => new Step(s.Title, s.Row, Enum.Parse<Skill>(s.Skill)))
+        .ToList();
 
     public static List<Position> Row(int row) => Keyboard.RightHandRow(row).ToList();
 
