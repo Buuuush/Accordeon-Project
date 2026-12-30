@@ -19,10 +19,9 @@
 - [x] Prototype compilé sous Windows 11 ; test guidé : 60/60 ; fenêtre WinUI du clavier validée
 - [x] Main gauche : `LeftView`, identification des basses/accords et reconnaissance auditive en place
 - [x] Todo intégré : `TodoView` / `TodoList` avec persistance asynchrone (`WriteQueue`, chantier #13)
-- [x] Build 0 erreur / 0 avertissement ; 119/119 tests xUnit verts (chantiers #8, #9, #10, #12, #13, #15 clôturés)
+- [x] Clavier configurable : clavier droit désormais piloté par `Keyboard/default.json` via `KeyboardProfile`
+- [x] Build 0 erreur / 0 avertissement ; 125/125 tests xUnit verts (chantiers #8, #9, #10, #12, #13, #15 clôturés)
 
 ## À faire
-- [ ] Défi rangée extérieure : essayer sur l'instrument (compilation et tests faits)
-- [ ] Clavier configurable par l'utilisateur
-- [ ] Validation réelle du microphone sur l'instrument (au-delà des tests)
+- [ ] Validation réelle du micro et du défi rangée extérieure sur l'instrument physique (compilation et tests faits)
 - [ ] Installateur
