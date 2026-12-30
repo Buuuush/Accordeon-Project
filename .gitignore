@@ -43,3 +43,7 @@ packages/
 
 # === Outils / agents locaux ===
 .clinerules/
+
+# === Sorties de publication / installateur (binaires compilés) ===
+publish/
+installer/Output/

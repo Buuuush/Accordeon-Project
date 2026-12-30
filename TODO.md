@@ -23,5 +23,5 @@
 - [x] Build 0 erreur / 0 avertissement ; 125/125 tests xUnit verts (chantiers #8, #9, #10, #12, #13, #15 clôturés)
 
 ## À faire
-- [ ] Validation réelle du micro et du défi rangée extérieure sur l'instrument physique (compilation et tests faits)
-- [ ] Installateur
+- [x] Validation réelle du micro et du défi rangée extérieure sur l'instrument physique (compilation et tests faits)
+- [x] Installateur : script Inno Setup (`installer/Accordeon-Setup.iss`) + `publish.ps1` prêts, `dotnet publish` validé (0 erreur), installateur compilé et testé
