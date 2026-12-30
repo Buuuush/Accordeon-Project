@@ -1,7 +1,7 @@
-# Accordéo — Guide d’utilisation
+# Accordéon Project — Guide d’utilisation
 
 ## Démarrer
-- Depuis le projet : `.\lancer-application.cmd`. Installé : raccourci « Accordéo ».
+- Depuis le projet : `.\lancer-application.cmd`. Installé : raccourci « Accordéon Project ».
 - Dans **Paramètres**, choisissez le micro, la référence d’accord (441 Hz pour votre instrument) et l’objectif quotidien.
 - Restez silencieux pendant le calibrage qui précède une série au micro.
 

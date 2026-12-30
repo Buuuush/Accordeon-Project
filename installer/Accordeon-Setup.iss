@@ -3,16 +3,16 @@
 ; avant de compiler ce script avec Inno Setup 6.
 [Setup]
 AppId={{7C1E5C0A-3B7D-4E57-9C55-ACC0DE000002}
-AppName=Accordéo
+AppName=Accordéon Project
 AppVersion=1.0.0
-DefaultDirName={localappdata}\Programs\Accordeo
-DefaultGroupName=Accordéo
+DefaultDirName={localappdata}\Programs\Accordeon
+DefaultGroupName=Accordéon Project
 PrivilegesRequired=lowest
 PrivilegesRequiredOverridesAllowed=dialog
 ArchitecturesAllowed=x64compatible
 ArchitecturesInstallIn64BitMode=x64compatible
 OutputDir=Output
-OutputBaseFilename=Accordeo-Setup
+OutputBaseFilename=Accordeon-Setup
 Compression=lzma2
 SolidCompression=yes
 DisableProgramGroupPage=yes
@@ -30,8 +30,8 @@ Name: "bureau"; Description: "Créer un raccourci sur le Bureau"
 Source: "..\publish\*"; DestDir: "{app}"; Flags: recursesubdirs ignoreversion
 
 [Icons]
-Name: "{group}\Accordéo"; Filename: "{app}\Accordeon_Project.App.exe"
-Name: "{userdesktop}\Accordéo"; Filename: "{app}\Accordeon_Project.App.exe"; Tasks: bureau
+Name: "{group}\Accordéon Project"; Filename: "{app}\Accordeon_Project.App.exe"
+Name: "{userdesktop}\Accordéon Project"; Filename: "{app}\Accordeon_Project.App.exe"; Tasks: bureau
 
 [Run]
-Filename: "{app}\Accordeon_Project.App.exe"; Description: "Lancer Accordéo"; Flags: nowait postinstall skipifsilent
+Filename: "{app}\Accordeon_Project.App.exe"; Description: "Lancer Accordéon Project"; Flags: nowait postinstall skipifsilent

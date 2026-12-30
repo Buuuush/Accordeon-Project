@@ -34,4 +34,4 @@ Write-Host "3/3  Compilation de l'installateur (installer\Accordeon-Setup.iss)..
 & $iscc.FullName installer\Accordeon-Setup.iss
 if ($LASTEXITCODE -ne 0) { throw "Inno Setup a échoué." }
 
-Write-Host "Terminé : $PSScriptRoot\installer\Output\Accordeo-Setup.exe"
+Write-Host "Terminé : $PSScriptRoot\installer\Output\Accordeon-Setup.exe"

@@ -1,4 +1,4 @@
-# Accordéo — prototype de reconnaissance (étape 1)
+# Accordéon Project — prototype de reconnaissance (étape 1)
 
 Ce n'est pas encore l'application : c'est un programme en console qui vérifie que votre
 micro et la détection reconnaissent bien votre accordéon.

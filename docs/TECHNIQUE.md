@@ -1,4 +1,4 @@
-# Accordéo — Documentation technique
+# Accordéon Project — Documentation technique
 
 ## Décisions
 - C# / .NET 10, WinUI 3 (Windows App SDK), application non empaquetée.

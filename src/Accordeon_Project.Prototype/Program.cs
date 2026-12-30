@@ -27,7 +27,7 @@ catch (Exception e)
 
 static string Menu()
 {
-    Console.WriteLine("Accordéo - prototype de reconnaissance\n");
+    Console.WriteLine("Accordéon Project - prototype de reconnaissance\n");
     Console.WriteLine("1. Test guidé des 60 positions de la main droite");
     Console.WriteLine("2. Écoute libre");
     Console.WriteLine("3. Réanalyser des enregistrements");

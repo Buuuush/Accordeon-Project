@@ -36,7 +36,7 @@ public sealed partial class MainWindow : Window
 #if DEBUG
         TodoEntry.Visibility = Visibility.Visible; // suivi du développement, absent de la version livrée
 #endif
-        Title = "Accordéo";
+        Title = "Accordéon Project";
         AppWindow.TitleBar.PreferredTheme = Microsoft.UI.Windowing.TitleBarTheme.UseDefaultAppMode;
         SizeAndCenter();
         ApplyMinimumSize();
@@ -73,14 +73,14 @@ public sealed partial class MainWindow : Window
         if (Store.Settings.Welcomed || Store.Progress.Totals().Attempts > 0) return;
         var mic = new MicCheck();
         var panel = new StackPanel { Spacing = 12 };
-        panel.Children.Add(new TextBlock { TextWrapping = TextWrapping.Wrap, Text = "Accordéo vous aide à connaître votre accordéon diatonique : notes, boutons, poussé et tiré, accords." });
+        panel.Children.Add(new TextBlock { TextWrapping = TextWrapping.Wrap, Text = "Accordéon Project vous aide à connaître votre accordéon diatonique : notes, boutons, poussé et tiré, accords." });
         panel.Children.Add(mic);
         panel.Children.Add(new TextBlock { TextWrapping = TextWrapping.Wrap, Text = "Instrument pris en charge : trois rangées à la main droite, main gauche à 12 boutons. Comparez avec « Mon clavier »." });
         panel.Children.Add(new TextBlock { TextWrapping = TextWrapping.Wrap, Text = "Le premier exercice (3 questions) se fait sans micro : vous pourrez le régler plus tard." });
         var dialog = new ContentDialog
         {
             XamlRoot = root.XamlRoot,
-            Title = "Bienvenue dans Accordéo",
+            Title = "Bienvenue dans Accordéon Project",
             Content = new ScrollViewer { Content = panel },
             PrimaryButtonText = "Premier exercice",
             CloseButtonText = "Plus tard",

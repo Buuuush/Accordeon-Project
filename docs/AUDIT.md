@@ -1,4 +1,4 @@
-# Accordéo : audit, refonte et validation
+# Accordéon Project : audit, refonte et validation
 
 ## A. Audit (C = critique, I = important, S = secondaire)
 Fichiers : dans `src/Accordeon_Project.App`.
