@@ -31,6 +31,13 @@ $RECYCLE.BIN/
 *.vsp
 *.vspx
 *.sap
+build_log*.txt
+csc_cmdline.txt
+
+# === Enregistrements audio générés par l'app (ne pas versionner) ===
+resultats/
+resultats-accords/
+resultats-gauche/
 
 # === Archives locales (ne pas versionner) ===
 projet_clean.zip
