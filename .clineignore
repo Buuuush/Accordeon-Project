@@ -1,0 +1,23 @@
+# Fichiers lourds et binaires
+*.wav
+*.zip
+*.exe
+*.dll
+
+# Dossiers d'enregistrements audio (inutiles pour coder)
+resultats/
+resultats-accords/
+resultats-gauche/
+
+# Dossiers de compilation .NET / WinUI
+**/bin/
+**/obj/
+**/project.assets.json
+**/*.nuget.*
+
+# Projet prototype non utilisé dans la refonte
+src/Accordeon_Project.Prototype/
+
+# Git et fichiers temporaires
+.git/
+.vs/

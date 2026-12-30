@@ -1,0 +1,11 @@
+c:\Users\elouen\Downloads\Accordeon_Project_refonte\Accordeon_Project\src\Accordeon_Project.Tests\SequenceExerciseTests.cs(5,29): error CS0246: The type or namespace name 'Position' could not be found (are you missing a using directive or an assembly reference?) [c:\Users\elouen\Downloads\Accordeon_Project_refonte\Accordeon_Project\src\Accordeon_Project.Tests\Accordeon_Project.Tests.csproj]
+
+Build FAILED.
+
+c:\Users\elouen\Downloads\Accordeon_Project_refonte\Accordeon_Project\src\Accordeon_Project.Tests\SequenceExerciseTests.cs(5,29): error CS0246: The type or namespace name 'Position' could not be found (are you missing a using directive or an assembly reference?) [c:\Users\elouen\Downloads\Accordeon_Project_refonte\Accordeon_Project\src\Accordeon_Project.Tests\Accordeon_Project.Tests.csproj]
+    0 Warning(s)
+    1 Error(s)
+
+Time Elapsed 00:00:00.26
+
+

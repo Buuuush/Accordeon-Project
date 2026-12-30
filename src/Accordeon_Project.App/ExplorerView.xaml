@@ -1,0 +1,45 @@
+<UserControl
+    x:Class="Accordeon_Project.App.ExplorerView"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <Grid ColumnSpacing="24" Padding="24">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="280" />
+            <ColumnDefinition Width="*" />
+            <ColumnDefinition Width="2*" />
+        </Grid.ColumnDefinitions>
+        <StackPanel Spacing="16">
+            <TextBlock Text="Clavier" Style="{ThemeResource SubtitleTextBlockStyle}" />
+            <RadioButtons x:Name="BellowsChoice" Header="Soufflet">
+                <x:String>Poussé</x:String>
+                <x:String>Tiré</x:String>
+            </RadioButtons>
+            <ToggleSwitch x:Name="PlayerView" Header="Vue" OffContent="De face" OnContent="Joueur (miroir)" />
+            <TextBlock x:Name="Status" TextWrapping="Wrap" Text="Cliquez sur un bouton pour l’entendre." />
+        </StackPanel>
+        <Grid Grid.Column="1" RowSpacing="12">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="*" />
+            </Grid.RowDefinitions>
+            <TextBlock Text="Main gauche" HorizontalAlignment="Center" />
+            <ScrollViewer x:Name="LeftArea" Grid.Row="1">
+                <Viewbox Stretch="Uniform" MaxHeight="520" VerticalAlignment="Top">
+                    <Canvas x:Name="LeftBoard" Width="155" Height="440" />
+                </Viewbox>
+            </ScrollViewer>
+        </Grid>
+        <Grid Grid.Column="2" RowSpacing="12">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="*" />
+            </Grid.RowDefinitions>
+            <TextBlock Text="Main droite" HorizontalAlignment="Center" />
+            <ScrollViewer x:Name="RightArea" Grid.Row="1">
+                <Viewbox Stretch="Uniform" MaxHeight="1056">
+                    <Canvas x:Name="Board" />
+                </Viewbox>
+            </ScrollViewer>
+        </Grid>
+    </Grid>
+</UserControl>

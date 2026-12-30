@@ -1,0 +1,45 @@
+# === Issues de build .NET ===
+bin/
+obj/
+[Dd]ebug/
+[Rr]elease/
+artifacts/
+publish/
+*.dll
+*.exe
+*.pdb
+*.cache
+
+# === Visual Studio / VS Code ===
+.vs/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.userprefs
+
+# === Fichiers temporaires / caches locaux ===
+*.tmp
+*.temp
+*.log
+*.illisible
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+*.psess
+*.vsp
+*.vspx
+*.sap
+
+# === Archives locales (ne pas versionner) ===
+projet_clean.zip
+*.zip
+
+# === NuGet ===
+*.nupkg
+packages/
+!packages/build/
+
+# === Outils / agents locaux ===
+.clinerules/

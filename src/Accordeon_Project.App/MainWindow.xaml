@@ -1,0 +1,59 @@
+<Window
+    x:Class="Accordeon_Project.App.MainWindow"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:local="using:Accordeon_Project.App">
+    <Grid Background="{ThemeResource SolidBackgroundFillColorBaseBrush}">
+        <NavigationView x:Name="Navigation" IsBackButtonVisible="Collapsed" IsSettingsVisible="False"
+                        OpenPaneLength="220" SelectionChanged="OnNavigate">
+            <NavigationView.MenuItems>
+                <NavigationViewItem Content="Accueil" Tag="home" Icon="Home" />
+                <NavigationViewItem Content="Apprendre" Tag="learn" Icon="Library" />
+                <NavigationViewItem Content="Jouer" Tag="play" Icon="Play" />
+                <NavigationViewItem Content="Explorer" Tag="explore" Icon="ViewAll" />
+                <NavigationViewItem Content="Progresser" Tag="progress" Icon="List" />
+            </NavigationView.MenuItems>
+            <NavigationView.FooterMenuItems>
+                <NavigationViewItem x:Name="TodoEntry" Content="Todo (développement)" Tag="todo" Icon="Bullets" Visibility="Collapsed" />
+                <NavigationViewItem Content="Paramètres" Tag="settings" Icon="Setting" />
+            </NavigationView.FooterMenuItems>
+            <Grid>
+                <local:HomeView x:Name="HomePage" />
+                <ScrollViewer x:Name="LearnPage" Visibility="Collapsed">
+                    <StackPanel x:Name="LearnPanel" Spacing="8" Padding="24" MaxWidth="960" />
+                </ScrollViewer>
+                <local:ExplorerView x:Name="Explorer" Visibility="Collapsed" />
+                <Grid x:Name="ChallengePage" Visibility="Collapsed">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="*" />
+                    </Grid.RowDefinitions>
+                    <Grid x:Name="SessionBanner" Grid.Row="0" Margin="24,12,24,0" Padding="16,8"
+                          Visibility="Collapsed" CornerRadius="8" HorizontalAlignment="Stretch"
+                          Background="{ThemeResource CardBackgroundFillColorDefaultBrush}">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="Auto" />
+                        </Grid.ColumnDefinitions>
+                    </Grid>
+                    <RadioButtons x:Name="Hand" Grid.Row="1" MaxColumns="5" Margin="24,12,24,0" SelectionChanged="OnHand">
+                        <x:String>Main droite</x:String>
+                        <x:String>Main gauche</x:String>
+                        <x:String>Accords</x:String>
+                        <x:String>Notes et soufflet</x:String>
+                        <x:String>Séquences</x:String>
+                    </RadioButtons>
+                    <local:ChallengeView x:Name="Challenge" Grid.Row="2" />
+                    <local:LeftView x:Name="Left" Grid.Row="2" Visibility="Collapsed" />
+                    <local:ChordView x:Name="Chord" Grid.Row="2" Visibility="Collapsed" />
+                    <local:GeneralView x:Name="General" Grid.Row="2" Visibility="Collapsed" />
+                    <local:SequenceView x:Name="Sequence" Grid.Row="2" Visibility="Collapsed" />
+                </Grid>
+                <local:TodoView x:Name="TodoPage" Visibility="Collapsed" />
+                <local:SettingsView x:Name="SettingsPage" Visibility="Collapsed" />
+                <local:ProgressView x:Name="ProgressPage" Visibility="Collapsed" />
+            </Grid>
+        </NavigationView>
+    </Grid>
+</Window>

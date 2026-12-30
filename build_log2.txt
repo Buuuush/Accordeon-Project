@@ -1,0 +1,9 @@
+c:\Users\elouen\Downloads\Accordeon_Project_refonte\Accordeon_Project\src\Accordeon_Project.Tests\SequenceExerciseTests.cs(5,29): error CS0246: Le nom de type ou d'espace de noms 'Position' est introuvable (vous manque-t-il une directive using ou une r├®f├®rence d'assembly┬á?) [c:\Users\elouen\Downloads\Accordeon_Project_refonte\Accordeon_Project\src\Accordeon_Project.Tests\Accordeon_Project.Tests.csproj]
+
+├ëCHEC de la build.
+
+c:\Users\elouen\Downloads\Accordeon_Project_refonte\Accordeon_Project\src\Accordeon_Project.Tests\SequenceExerciseTests.cs(5,29): error CS0246: Le nom de type ou d'espace de noms 'Position' est introuvable (vous manque-t-il une directive using ou une r├®f├®rence d'assembly┬á?) [c:\Users\elouen\Downloads\Accordeon_Project_refonte\Accordeon_Project\src\Accordeon_Project.Tests\Accordeon_Project.Tests.csproj]
+    0 Avertissement(s)
+    1 Erreur(s)
+
+Temps ├®coul├® 00:00:00.19

@@ -1,0 +1,84 @@
+<UserControl
+    x:Class="Accordeon_Project.App.ChallengeView"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <Grid ColumnSpacing="24" Padding="24">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="340" />
+            <ColumnDefinition Width="*" />
+        </Grid.ColumnDefinitions>
+        <ScrollViewer>
+            <StackPanel Spacing="12">
+                <TextBlock Text="Main droite" Style="{ThemeResource SubtitleTextBlockStyle}" />
+                <ComboBox x:Name="Rows" Header="Rangée" HorizontalAlignment="Stretch">
+                    <x:String>Extérieure</x:String>
+                    <x:String>Médiane</x:String>
+                    <x:String>Intérieure</x:String>
+                    <x:String>Clavier droit complet</x:String>
+                    <x:String>Ma sélection</x:String>
+                </ComboBox>
+                <ToggleButton x:Name="SelectButtons" Content="Choisir les boutons" Click="OnSelect" Visibility="Collapsed" />
+                <ComboBox x:Name="Level" Header="Exercice" HorizontalAlignment="Stretch">
+                    <x:String>1 · Nommer la note d’un bouton (sans micro)</x:String>
+                    <x:String>2 · Jouer la note demandée</x:String>
+                    <x:String>3 · Retrouver la note à l’oreille</x:String>
+                </ComboBox>
+                <StackPanel x:Name="FormatHost" />
+                <Expander Header="Options" HorizontalAlignment="Stretch" HorizontalContentAlignment="Stretch">
+                    <StackPanel Spacing="12">
+                        <ComboBox x:Name="Way" Header="Soufflet travaillé" HorizontalAlignment="Stretch">
+                            <x:String>Poussé et tiré</x:String>
+                            <x:String>Poussé seulement</x:String>
+                            <x:String>Tiré seulement</x:String>
+                        </ComboBox>
+                        <ToggleSwitch x:Name="UseTimer" Header="Chronomètre" OffContent="Désactivé" OnContent="Activé" />
+                        <Slider x:Name="Duration" Header="Temps de réponse (secondes)" Minimum="4" Maximum="60" Value="15" StepFrequency="1" />
+                        <CheckBox x:Name="Reference" Content="Faire entendre un Sol de référence" />
+                        <CheckBox x:Name="Confirm" Content="Demander aussi le bouton et le sens" />
+                    </StackPanel>
+                </Expander>
+                <StackPanel Orientation="Horizontal" Spacing="8">
+                    <Button x:Name="Start" Content="Commencer" Click="OnStart" Style="{ThemeResource AccentButtonStyle}" />
+                    <Button x:Name="End" Content="Terminer" Click="OnEnd" IsEnabled="False" />
+                </StackPanel>
+                <TextBlock x:Name="Score" />
+                <TextBlock x:Name="Question" Style="{ThemeResource TitleTextBlockStyle}" TextWrapping="Wrap" />
+                <ProgressBar x:Name="Remaining" Maximum="1" Visibility="Collapsed" />
+                <VariableSizedWrapGrid x:Name="Choices" Orientation="Horizontal" MaximumRowsOrColumns="4"
+                                       ItemWidth="80" ItemHeight="44" Visibility="Collapsed" />
+                <InfoBar x:Name="Feedback" IsClosable="False" IsOpen="False" />
+                <ProgressBar x:Name="InputLevel" Maximum="1" Visibility="Collapsed" />
+                <TextBlock x:Name="Hearing" TextWrapping="Wrap" Visibility="Collapsed" />
+                <Button x:Name="Retry" Content="Réessayer" Click="OnRetry" Visibility="Collapsed" />
+                <StackPanel Orientation="Horizontal" Spacing="8">
+                    <Button x:Name="Replay" Content="Écouter" Click="OnReplay" />
+                    <Button x:Name="Reveal" Content="Voir" Click="OnReveal" />
+                    <Button x:Name="Next" Content="Suivant" Click="OnNext" />
+                </StackPanel>
+            </StackPanel>
+        </ScrollViewer>
+        <Grid Grid.Column="1">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto" MinHeight="96" />
+                <RowDefinition Height="*" />
+            </Grid.RowDefinitions>
+            <StackPanel x:Name="ConfirmPanel" HorizontalAlignment="Left" VerticalAlignment="Top">
+                <StackPanel Orientation="Horizontal" Spacing="8">
+                    <Ellipse Width="14" Height="14" Fill="#005FB8" />
+                    <TextBlock Text="Poussé" Margin="0,0,16,0" />
+                    <Ellipse Width="14" Height="14" Fill="#C42B1C" />
+                    <TextBlock Text="Tiré" />
+                </StackPanel>
+                <RadioButtons x:Name="Bellows" Header="Sens joué" Visibility="Collapsed" MaxColumns="2">
+                    <x:String>Poussé</x:String>
+                    <x:String>Tiré</x:String>
+                </RadioButtons>
+            </StackPanel>
+            <ScrollViewer x:Name="BoardArea" Grid.Row="1">
+                <Viewbox Stretch="Uniform" MaxHeight="1056">
+                    <Canvas x:Name="Board" />
+                </Viewbox>
+            </ScrollViewer>
+        </Grid>
+    </Grid>
+</UserControl>

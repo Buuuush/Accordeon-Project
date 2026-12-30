@@ -1,0 +1,318 @@
+{
+  "title": "Hanter-dro da Languidic (complet)",
+  "tempoBpm": 160,
+  "notes": [
+    {
+      "note": "Mi5",
+      "bellows": "Tiré",
+      "duration": 0.5,
+      "measure": 1
+    },
+    {
+      "note": "Mi5",
+      "bellows": "Tiré",
+      "duration": 0.25,
+      "measure": 1
+    },
+    {
+      "note": "Ré5",
+      "bellows": "Poussé",
+      "duration": 0.25,
+      "measure": 1
+    },
+    {
+      "note": "Do5",
+      "bellows": "Tiré",
+      "duration": 0.5,
+      "measure": 2
+    },
+    {
+      "note": "Mi5",
+      "bellows": "Tiré",
+      "duration": 0.5,
+      "measure": 2
+    },
+    {
+      "note": "La4",
+      "bellows": "Tiré",
+      "duration": 1,
+      "measure": 3
+    },
+    {
+      "note": "Mi5",
+      "bellows": "Tiré",
+      "duration": 0.5,
+      "measure": 4
+    },
+    {
+      "note": "Mi5",
+      "bellows": "Tiré",
+      "duration": 0.25,
+      "measure": 4
+    },
+    {
+      "note": "Ré5",
+      "bellows": "Poussé",
+      "duration": 0.25,
+      "measure": 4
+    },
+    {
+      "note": "Do5",
+      "bellows": "Tiré",
+      "duration": 0.5,
+      "measure": 5
+    },
+    {
+      "note": "Ré5",
+      "bellows": "Poussé",
+      "duration": 0.5,
+      "measure": 5
+    },
+    {
+      "note": "Mi5",
+      "bellows": "Tiré",
+      "duration": 0.5,
+      "measure": 6
+    },
+    {
+      "note": "Sol5",
+      "bellows": "Poussé",
+      "duration": 0.5,
+      "measure": 6
+    },
+    {
+      "note": "Mi5",
+      "bellows": "Tiré",
+      "duration": 0.5,
+      "measure": 7
+    },
+    {
+      "note": "Mi5",
+      "bellows": "Tiré",
+      "duration": 0.25,
+      "measure": 7
+    },
+    {
+      "note": "Ré5",
+      "bellows": "Poussé",
+      "duration": 0.25,
+      "measure": 7
+    },
+    {
+      "note": "Do5",
+      "bellows": "Tiré",
+      "duration": 0.5,
+      "measure": 8
+    },
+    {
+      "note": "Mi5",
+      "bellows": "Tiré",
+      "duration": 0.5,
+      "measure": 8
+    },
+    {
+      "note": "La4",
+      "bellows": "Tiré",
+      "duration": 1,
+      "measure": 9
+    },
+    {
+      "note": "Mi5",
+      "bellows": "Tiré",
+      "duration": 0.5,
+      "measure": 10
+    },
+    {
+      "note": "Mi5",
+      "bellows": "Tiré",
+      "duration": 0.25,
+      "measure": 10
+    },
+    {
+      "note": "Ré5",
+      "bellows": "Poussé",
+      "duration": 0.25,
+      "measure": 10
+    },
+    {
+      "note": "Do5",
+      "bellows": "Tiré",
+      "duration": 0.5,
+      "measure": 11
+    },
+    {
+      "note": "Ré5",
+      "bellows": "Poussé",
+      "duration": 0.5,
+      "measure": 11
+    },
+    {
+      "note": "Mi5",
+      "bellows": "Tiré",
+      "duration": 1,
+      "measure": 12
+    },
+    {
+      "note": "Mi5",
+      "bellows": "Tiré",
+      "duration": 0.5,
+      "measure": 13
+    },
+    {
+      "note": "Mi5",
+      "bellows": "Tiré",
+      "duration": 0.25,
+      "measure": 13
+    },
+    {
+      "note": "Mi5",
+      "bellows": "Tiré",
+      "duration": 0.25,
+      "measure": 13
+    },
+    {
+      "note": "Fa5",
+      "bellows": "Tiré",
+      "duration": 0.5,
+      "measure": 14
+    },
+    {
+      "note": "Mi5",
+      "bellows": "Tiré",
+      "duration": 0.5,
+      "measure": 14
+    },
+    {
+      "note": "Si4",
+      "bellows": "Poussé",
+      "duration": 0.5,
+      "measure": 15
+    },
+    {
+      "note": "Do5",
+      "bellows": "Tiré",
+      "duration": 0.5,
+      "measure": 15
+    },
+    {
+      "note": "Ré5",
+      "bellows": "Poussé",
+      "duration": 0.5,
+      "measure": 16
+    },
+    {
+      "note": "Mi5",
+      "bellows": "Tiré",
+      "duration": 0.25,
+      "measure": 16
+    },
+    {
+      "note": "Ré5",
+      "bellows": "Poussé",
+      "duration": 0.25,
+      "measure": 16
+    },
+    {
+      "note": "Do5",
+      "bellows": "Tiré",
+      "duration": 0.5,
+      "measure": 17
+    },
+    {
+      "note": "La4",
+      "bellows": "Tiré",
+      "duration": 0.25,
+      "measure": 17
+    },
+    {
+      "note": "Do5",
+      "bellows": "Tiré",
+      "duration": 0.25,
+      "measure": 17
+    },
+    {
+      "note": "Si4",
+      "bellows": "Poussé",
+      "duration": 1,
+      "measure": 18
+    },
+    {
+      "note": "Mi5",
+      "bellows": "Tiré",
+      "duration": 0.5,
+      "measure": 19
+    },
+    {
+      "note": "Mi5",
+      "bellows": "Tiré",
+      "duration": 0.25,
+      "measure": 19
+    },
+    {
+      "note": "Mi5",
+      "bellows": "Tiré",
+      "duration": 0.25,
+      "measure": 19
+    },
+    {
+      "note": "Fa5",
+      "bellows": "Tiré",
+      "duration": 0.5,
+      "measure": 20
+    },
+    {
+      "note": "Mi5",
+      "bellows": "Tiré",
+      "duration": 0.5,
+      "measure": 20
+    },
+    {
+      "note": "Si4",
+      "bellows": "Poussé",
+      "duration": 0.5,
+      "measure": 21
+    },
+    {
+      "note": "Do5",
+      "bellows": "Tiré",
+      "duration": 0.5,
+      "measure": 21
+    },
+    {
+      "note": "Ré5",
+      "bellows": "Poussé",
+      "duration": 0.5,
+      "measure": 22
+    },
+    {
+      "note": "Mi5",
+      "bellows": "Tiré",
+      "duration": 0.25,
+      "measure": 22
+    },
+    {
+      "note": "Ré5",
+      "bellows": "Poussé",
+      "duration": 0.25,
+      "measure": 22
+    },
+    {
+      "note": "Do5",
+      "bellows": "Tiré",
+      "duration": 0.5,
+      "measure": 23
+    },
+    {
+      "note": "Si4",
+      "bellows": "Poussé",
+      "duration": 0.5,
+      "measure": 23
+    },
+    {
+      "note": "La4",
+      "bellows": "Tiré",
+      "duration": 1,
+      "measure": 24
+    }
+  ]
+}
