@@ -17,8 +17,7 @@ Compression=lzma2
 SolidCompression=yes
 DisableProgramGroupPage=yes
 UninstallDisplayIcon={app}\Accordeon_Project.App.exe
-; Décommenter dès qu'un fichier installer\icon.ico existe :
-; SetupIconFile=icon.ico
+SetupIconFile=icon.ico
 
 [Languages]
 Name: "french"; MessagesFile: "compiler:Languages\French.isl"
