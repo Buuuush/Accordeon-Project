@@ -20,6 +20,12 @@
 - **Accords** : `ChordRecognizer`. Le spectre est décomposé sur les 60 notes seules (moindres carrés non négatifs).
   Essai sur les enregistrements : 117/122 accords validés (réglage fait sur ces mêmes sons).
 
+## Enregistrements utilisateur
+- `SoundRecorderView` (App, sans XAML) : séance guidée en trois modes (main droite, main gauche, accords) ; ouverte depuis `SettingsView` (« Enregistrer mes sons »), hébergée dans `MainWindow` (`SoundPage`).
+- `SoundRecorderService` : réutilise le micro partagé via `IMicService.GetOrStart()` (aucune nouvelle instance de `Microphone`). Calibration : 3 s de silence, seuil `max(bruit * 3, 0.002)`. Capture : attente d’une attaque (30 s max), 2 s de stabilisation, 1 s capturée ; écriture atomique (fichier `.tmp` puis renommage).
+- `Settings.RecordingsFolder` (dossier choisi dans Paramètres) est persisté dans `reglages.json` et sauvegardé immédiatement au choix du dossier.
+- `Recordings` (Core) : chemins et noms des WAV. Main droite : `resultats\{séance}\{i+1:00}_{Midi}.wav` ; main gauche : `resultats-gauche\{séance}\{i+1:00}_{Soufflet}_{Kind}_{Name}.wav` ; accords : `resultats-accords\tous\…`. Séance = `yyyy-MM-dd_HH-mm-ss`. `Find` remonte les dossiers parents depuis `AppContext.BaseDirectory` pour retrouver les sons (utilisé par `SoundPlayer` et `ChordView`). `Prepare` harmonise le volume et ajoute des fondus avant lecture.
+
 ## Claviers
 - Main droite : `Keyboard.cs` (La4 = 440 Hz). Positions à l’écran : `Layout.cs`.
 - Main gauche : `LeftHand.cs`. Accords : `Chords.cs`, déduits du clavier.

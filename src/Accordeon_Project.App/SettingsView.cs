@@ -14,6 +14,8 @@ public sealed class SettingsView : UserControl, IViewLifecycle
     readonly NumberBox goal = new() { Header = "Objectif par jour, en réponses (0 = aucun)", Minimum = 0, Maximum = 500, MaxWidth = 360, HorizontalAlignment = HorizontalAlignment.Left };
     readonly Slider tolerance = new() { Header = "Précision demandée : écart accepté en cents", Minimum = 10, Maximum = 50, StepFrequency = 5, Width = 360, HorizontalAlignment = HorizontalAlignment.Left };
     readonly TextBlock status = new() { TextWrapping = TextWrapping.Wrap };
+    /// <summary>Affiche le dossier d'enregistrement choisi, ou « Par défaut » s'il n'y en a pas.</summary>
+    readonly TextBlock recordingsFolder = new() { TextWrapping = TextWrapping.Wrap };
     Window? owner;
     bool loading;
     readonly DispatcherQueueTimer saveTimer;
@@ -47,6 +49,38 @@ public sealed class SettingsView : UserControl, IViewLifecycle
             status.Text = "Sauvegarde importée. Les anciens fichiers sont gardés avec l’extension « .avant-import ».";
         });
 
+        // Section « Mes enregistrements » : choix du dossier et lancement de la vue d'enregistrement.
+        var chooseFolder = new Button { Content = "Choisir le dossier d'enregistrement…" };
+        var recordSounds = new Button { Content = "Enregistrer mes sons" };
+        chooseFolder.Click += async (_, _) => await Run(async () =>
+        {
+            var picker = new FolderPicker();
+            WinRT.Interop.InitializeWithWindow.Initialize(picker, WinRT.Interop.WindowNative.GetWindowHandle(owner));
+            if (await picker.PickSingleFolderAsync() is not { } folder) return;
+            // Le chemin est écrit directement dans les réglages puis sauvegardé immédiatement,
+            // indépendamment de la sauvegarde débouncée des autres paramètres.
+            Store.Settings.RecordingsFolder = folder.Path;
+            try { _ = Store.SaveSettingsAsync(); }
+            catch (Exception e) { status.Text = $"Dossier non enregistré. {Practice.Friendly(e)}"; }
+            UpdateRecordingsFolderText();
+            status.Text = $"Dossier d'enregistrement : {folder.Path}";
+        });
+        recordSounds.Click += async (_, _) => await Run(async () =>
+        {
+            // Ouvre la vue d'enregistrement dans une boîte de dialogue ;
+            // à la fermeture, le micro partagé est remis à zéro pour les autres vues.
+            var dialog = new ContentDialog
+            {
+                Title = "Enregistrer mes sons",
+                Content = new SoundRecorderView(),
+                CloseButtonText = "Fermer",
+                DefaultButton = ContentDialogButton.Close,
+                XamlRoot = XamlRoot,
+            };
+            await dialog.ShowAsync();
+            await MicService.Shared.ResetAsync();
+        });
+
         sensitivity.ValueChanged += (_, _) => ScheduleSave();
         reference.ValueChanged += (_, _) => ScheduleSave();
         goal.ValueChanged += (_, _) => ScheduleSave();
@@ -68,6 +102,7 @@ public sealed class SettingsView : UserControl, IViewLifecycle
             Help("Paramètres", "TitleTextBlockStyle"), mic, goal,
             new Expander { Header = "Réglages avancés", Content = advanced, HorizontalAlignment = HorizontalAlignment.Stretch },
             Help("Vos données", "SubtitleTextBlockStyle"), export, import, status,
+            Help("Mes enregistrements", "SubtitleTextBlockStyle"), chooseFolder, recordingsFolder, recordSounds,
         }) panel.Children.Add(element);
         Content = new ScrollViewer { Content = panel };
     }
@@ -95,8 +130,15 @@ public sealed class SettingsView : UserControl, IViewLifecycle
         reference.Value = Store.Settings.A4;
         goal.Value = Store.Settings.DailyGoal;
         tolerance.Value = Store.Settings.Tolerance;
+        UpdateRecordingsFolderText();
         loading = false;
     }
+
+    /// <summary>Affiche le chemin du dossier d'enregistrement, ou « Par défaut » s'il n'est pas défini.</summary>
+    void UpdateRecordingsFolderText() =>
+        recordingsFolder.Text = string.IsNullOrWhiteSpace(Store.Settings.RecordingsFolder)
+            ? "Dossier d'enregistrement : Par défaut"
+            : $"Dossier d'enregistrement : {Store.Settings.RecordingsFolder}";
 
     void ScheduleSave()
     {

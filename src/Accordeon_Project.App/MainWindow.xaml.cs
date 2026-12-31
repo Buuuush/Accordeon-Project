@@ -138,6 +138,7 @@ public sealed partial class MainWindow : Window
         Explorer.Visibility = tag == "explore" ? Visibility.Visible : Visibility.Collapsed;
         ChallengePage.Visibility = tag == "play" ? Visibility.Visible : Visibility.Collapsed;
         ProgressPage.Visibility = tag == "progress" ? Visibility.Visible : Visibility.Collapsed;
+        SoundPage.Visibility = tag == "sound" ? Visibility.Visible : Visibility.Collapsed;
         TodoPage.Visibility = tag == "todo" ? Visibility.Visible : Visibility.Collapsed;
         SettingsPage.Visibility = tag == "settings" ? Visibility.Visible : Visibility.Collapsed;
         // Cycle de vie uniforme : on quitte la vue précédente, puis on entre dans la nouvelle.
@@ -147,6 +148,7 @@ public sealed partial class MainWindow : Window
             "progress" => ProgressPage,
             "todo" => TodoPage,
             "settings" => SettingsPage,
+            "sound" => SoundPage,
             // Les quatre vues d'entraînement partagent la page « Jouer » : la sous-vue active suit le choix de main.
             "play" => Hand.SelectedIndex switch { 1 => Left, 2 => Chord, 3 => null, 4 => Sequence, _ => Challenge },
             _ => null,

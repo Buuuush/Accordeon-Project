@@ -14,6 +14,14 @@
 
 En entraînement libre, les réponses comptent dans l’objectif du jour, pas dans la maîtrise.
 
+## Enregistrer mes propres sons
+- Dans **Paramètres**, choisissez le dossier d’enregistrement (il est mémorisé immédiatement), puis cliquez sur « Enregistrer mes sons ».
+- Choisissez la séance : **main droite** (60 sons), **main gauche** (24 sons) ou **accords**.
+- Commencez par « Calibrer le micro » : restez silencieux 3 secondes pour mesurer le bruit de fond.
+- Suivez la consigne affichée, puis « Enregistrer » : jouez le son et tenez-le (2 à 4 secondes selon la consigne). « Arrêter » annule la capture en cours.
+- « Réécouter » rejoue le dernier son enregistré ; « Refaire » réenregistre le son affiché, sans repartir de la séance.
+- Les sons enregistrés sont ensuite utilisés dans les exercices à la place des sons de synthèse.
+
 ## Exercices
 | Catégorie | Niveau 1 | Niveau 2 | Niveau 3 |
 |---|---|---|---|

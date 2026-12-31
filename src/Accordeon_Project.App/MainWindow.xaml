@@ -12,6 +12,7 @@
                 <NavigationViewItem Content="Jouer" Tag="play" Icon="Play" />
                 <NavigationViewItem Content="Explorer" Tag="explore" Icon="ViewAll" />
                 <NavigationViewItem Content="Progresser" Tag="progress" Icon="List" />
+                <NavigationViewItem Content="Sons" Tag="sound" Icon="Record2" />
             </NavigationView.MenuItems>
             <NavigationView.FooterMenuItems>
                 <NavigationViewItem x:Name="TodoEntry" Content="Todo (développement)" Tag="todo" Icon="Bullets" Visibility="Collapsed" />
@@ -53,6 +54,7 @@
                 <local:TodoView x:Name="TodoPage" Visibility="Collapsed" />
                 <local:SettingsView x:Name="SettingsPage" Visibility="Collapsed" />
                 <local:ProgressView x:Name="ProgressPage" Visibility="Collapsed" />
+                <local:SoundRecorderView x:Name="SoundPage" Visibility="Collapsed" />
             </Grid>
         </NavigationView>
     </Grid>

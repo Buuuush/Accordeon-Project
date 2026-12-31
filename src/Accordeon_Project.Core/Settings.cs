@@ -16,6 +16,9 @@ public sealed class Settings
     public int LastLevel { get; set; }
     public int LastRows { get; set; }
 
+    /// <summary>Dossier de sortie des enregistrements audio de l'utilisateur (null si non choisi).</summary>
+    public string? RecordingsFolder { get; set; }
+
     public static Settings Load(string path)
     {
         try { return File.Exists(path) ? JsonSerializer.Deserialize<Settings>(File.ReadAllText(path)) ?? new() : new(); }
